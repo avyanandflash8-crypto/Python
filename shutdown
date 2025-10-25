@@ -1,0 +1,8 @@
+a = str(input("Enter a boolean is caps only:"))
+def shut(a):
+    if a=="YES":
+        print("Shutting Down")
+    elif a=="NO":
+        print("Aborting the shutting down process")
+    else:
+        print("sorry")

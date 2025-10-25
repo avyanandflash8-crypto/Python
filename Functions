@@ -1,0 +1,6 @@
+def weather_condition():
+    print("weather is harsh in summer")
+    print("Pleasent in spring")
+    
+weather_condition()
+

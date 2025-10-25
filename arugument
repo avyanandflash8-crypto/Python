@@ -1,0 +1,7 @@
+f = input("Enter a value:")
+for i in f :
+    if(i=='A'):
+        print("A is found")
+        break
+    else:
+        print("A is not found")

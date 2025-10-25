@@ -1,0 +1,5 @@
+r = float(input("Enter radius of the circle:"))
+
+def circum(r):
+    return(3.14*2*r)
+print("Circumfrence of the circle=",circum(r))
